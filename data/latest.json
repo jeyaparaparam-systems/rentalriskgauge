@@ -1,16 +1,16 @@
 {
- "asOf": "2026-12-01",
- "updatedAt": "2026-12-01T19:42:33Z",
- "note": "Stock markets were fairly steady today, with the VIX fear index at 22.0. Mortgage rates are 7.21% and the 10-year Treasury yield closed at 4.94%, so borrowing remains expensive. The single-family homes & condos score is 54 (Elevated, unchanged) and the apartment buildings (5+ units) score is 46 (Elevated, unchanged).",
+ "asOf": "2026-12-02",
+ "updatedAt": "2026-12-03T00:49:40Z",
+ "note": "Stock markets calmed down today, and the VIX fear index fell to 19.3. Mortgage rates are 7.21% and the 10-year Treasury yield closed at 5.06%, so borrowing remains expensive. The single-family homes & condos score is 54 (Elevated, unchanged) and the apartment buildings (5+ units) score is 49 (Elevated, up 2.6).",
  "model": "v5.3",
  "licensedData": true,
  "inputs": {
-  "vix": 21.96,
+  "vix": 19.26,
   "mort": 7.21,
   "mortChg": 0.98,
   "unemp": 4.14,
-  "t10": 4.94,
-  "vixAvg": 23.86,
+  "t10": 5.06,
+  "vixAvg": 23.78,
   "hpSJ": -2.15,
   "p2rSJ": 106.1,
   "techJobs": -2.73,
@@ -28,25 +28,21 @@
   "permIdx": 84.3,
   "ins": 3.0,
   "baa": 1.56,
-  "ndxDD": 13.3,
+  "ndxDD": 11.9,
   "mos": 1.8,
   "cs": 3.71,
   "p2r": 113.2,
   "cap": 5.9,
-  "vac": 3.62,
-  "vacChg": -1.26,
-  "rent": 11.82
+  "vac": 3.74,
+  "vacChg": -1.15,
+  "rent": 12.36
  },
  "signals": {
   "vix": {
-   "iso": "2026-11-30",
-   "date": "Nov 30 close",
-   "detail": "Down from 23.81 the day before. The long-term average is about 19.5. The score uses the 20-market-day average (23.9), so a one-day jump moves it less.",
+   "iso": "2026-12-01",
+   "date": "Dec 1 close",
+   "detail": "Down from 21.96 the day before. The long-term average is about 19.5. The score uses the 20-market-day average (23.8), so a one-day jump moves it less.",
    "series": [
-    [
-     "Oct 20",
-     17.31
-    ],
     [
      "Oct 21",
      16.68
@@ -162,6 +158,10 @@
     [
      "Nov 30",
      21.96
+    ],
+    [
+     "Dec 1",
+     19.26
     ]
    ]
   },
@@ -282,9 +282,9 @@
    ]
   },
   "unemp": {
-   "iso": "2026-09-01",
-   "date": "September 2026 (unemployment, all jobs) · October (tech jobs)",
-   "detail": "Seasonally adjusted: San Francisco–Oakland area 4.2%, San Jose area 4.0%, weighted by the size of each labor force. The U.S. rate is 4.2%. Tech jobs are down 2.7% from a year ago."
+   "iso": "2026-10-01",
+   "date": "October 2026 (unemployment, all jobs) · October (tech jobs)",
+   "detail": "Seasonally adjusted: San Francisco–Oakland area 4.2%, San Jose area 4.0%, weighted by the size of each labor force. The U.S. rate is 4.1%. Tech jobs are down 2.7% from a year ago."
   },
   "supply": {
    "iso": "2026-10-01",
@@ -426,18 +426,10 @@
    "detail": "Home prices compared with San Francisco-area rents are close to their 2005–2025 average."
   },
   "t10": {
-   "iso": "2026-11-27",
-   "date": "Nov 27 close",
-   "detail": "Up from 4.85% the day before.",
+   "iso": "2026-12-01",
+   "date": "Dec 1 close",
+   "detail": "Up from 4.93% the day before.",
    "series": [
-    [
-     "Oct 15",
-     5.1
-    ],
-    [
-     "Oct 16",
-     5.09
-    ],
     [
      "Oct 19",
      5.15
@@ -549,6 +541,14 @@
     [
      "Nov 27",
      4.94
+    ],
+    [
+     "Nov 30",
+     4.93
+    ],
+    [
+     "Dec 1",
+     5.06
     ]
    ]
   },
@@ -573,14 +573,14 @@
    "detail": "27,894 homes were permitted in the San Francisco and San Jose metro areas over the past 24 months, about 16% below the 2005–2025 average pace."
   },
   "baa": {
-   "iso": "2026-11-27",
-   "date": "Nov 27 close",
+   "iso": "2026-12-01",
+   "date": "Dec 1 close",
    "detail": "Baa-rated company bonds paid 1.56 percentage points more than the 10-year Treasury (Moody's, via FRED). That is near the low end of the past 20 years: lenders are comfortable."
   },
   "ndx": {
-   "iso": "2026-11-30",
-   "date": "Nov 30 close",
-   "detail": "The Nasdaq-100 closed at 27,065.43, 13.3% below its 12-month high of 31,224.69 on Oct 6."
+   "iso": "2026-12-01",
+   "date": "Dec 1 close",
+   "detail": "The Nasdaq-100 closed at 27,523.77, 11.9% below its 12-month high of 31,224.69 on Oct 6."
   },
   "supplyP": {
    "iso": "2026-10-01",
@@ -681,14 +681,14 @@
    "detail": "Average for all San Francisco Bay Area apartment buildings (CoStar), up from 5.5% a year ago. Newer, high-end buildings sell at about 4.25–4.65%, which is below the Treasury yield."
   },
   "vac": {
-   "iso": "2026-10-01",
-   "date": "October 2026",
-   "detail": "Apartment List vacancy index for the San Francisco and San Jose metro areas: 3.6%, down from 4.9% a year ago."
+   "iso": "2026-11-01",
+   "date": "November 2026",
+   "detail": "Apartment List vacancy index for the San Francisco and San Jose metro areas: 3.7%, down from 4.9% a year ago."
   },
   "rent": {
-   "iso": "2026-10-01",
-   "date": "October 2026",
-   "detail": "Typical rent on new leases in the San Francisco and San Jose metro areas (Apartment List): $3,124 a month, up 11.8% from a year ago."
+   "iso": "2026-11-01",
+   "date": "November 2026",
+   "detail": "Typical rent on new leases in the San Francisco and San Jose metro areas (Apartment List): $3,113 a month, up 12.4% from a year ago."
   },
   "ins": {
    "iso": "2026-09-01",
@@ -706,17 +706,21 @@
    "detail": "San Jose-area home prices compared with rents: about 6% above normal."
   }
  },
- "score": 54.0,
- "mfScore": 46.5,
+ "score": 53.8,
+ "mfScore": 49.1,
  "pubScore": 53.8,
- "pubMf": 36.3,
+ "pubMf": 37.8,
  "warn": {
-  "workers": 628,
-  "notices": 40,
+  "workers": 880,
+  "notices": 45,
   "period": "Last 30 days",
-  "date": "Dec 1, 2026",
-  "iso": "2026-12-01",
+  "date": "Dec 2, 2026",
+  "iso": "2026-12-02",
   "top": [
+   {
+    "company": "Cisco Systems, Inc.",
+    "workers": 182
+   },
    {
     "company": "Weil, Gotshal & Manges LLP",
     "workers": 85
@@ -728,12 +732,8 @@
    {
     "company": "Wedgewood Village Pharmacy, LLC",
     "workers": 71
-   },
-   {
-    "company": "Crunchbase, Inc.",
-    "workers": 67
    }
   ],
-  "detail": "628 workers are covered by layoff notices filed in the last 30 days."
+  "detail": "880 workers are covered by layoff notices filed in the last 30 days."
  }
 }

@@ -654,5 +654,46 @@
    "vacChg": -1.26,
    "rent": 11.82
   }
+ },
+ {
+  "date": "2026-12-02",
+  "score": 53.8,
+  "mfScore": 49.1,
+  "pubScore": 53.8,
+  "pubMf": 37.8,
+  "model": "v5.3",
+  "inputs": {
+   "vix": 19.26,
+   "mort": 7.21,
+   "mortChg": 0.98,
+   "unemp": 4.14,
+   "t10": 5.06,
+   "vixAvg": 23.78,
+   "hpSJ": -2.15,
+   "p2rSJ": 106.1,
+   "techJobs": -2.73,
+   "payroll": 1.18,
+   "lpr": 2.52,
+   "listYoY": 25.7,
+   "priceCut": 32.5,
+   "hp": -2.83,
+   "cr": 0.89,
+   "p2rF": 100.8,
+   "sloos": 5.0,
+   "vacRel": -0.3,
+   "vacRelChg": 0.0,
+   "rentCPI": 2.65,
+   "permIdx": 84.3,
+   "ins": 3.0,
+   "baa": 1.56,
+   "ndxDD": 11.9,
+   "mos": 1.8,
+   "cs": 3.71,
+   "p2r": 113.2,
+   "cap": 5.9,
+   "vac": 3.74,
+   "vacChg": -1.15,
+   "rent": 12.36
+  }
  }
 ]
