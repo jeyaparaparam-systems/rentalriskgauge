@@ -1,16 +1,16 @@
 {
- "asOf": "2026-12-02",
- "updatedAt": "2026-12-03T00:49:40Z",
- "note": "Stock markets calmed down today, and the VIX fear index fell to 19.3. Mortgage rates are 7.21% and the 10-year Treasury yield closed at 5.06%, so borrowing remains expensive. The single-family homes & condos score is 54 (Elevated, unchanged) and the apartment buildings (5+ units) score is 49 (Elevated, up 2.6).",
+ "asOf": "2026-12-03",
+ "updatedAt": "2026-12-04T03:25:34Z",
+ "note": "Stock markets were fairly steady today, with the VIX fear index at 18.5. Mortgage rates are 7.21% and the 10-year Treasury yield closed at 5.08%, so borrowing remains expensive. The single-family homes & condos score is 54 (Elevated, unchanged) and the apartment buildings (5+ units) score is 49 (Elevated, unchanged).",
  "model": "v5.3",
  "licensedData": true,
  "inputs": {
-  "vix": 19.26,
+  "vix": 18.46,
   "mort": 7.21,
-  "mortChg": 0.98,
+  "mortChg": 1.02,
   "unemp": 4.14,
-  "t10": 5.06,
-  "vixAvg": 23.78,
+  "t10": 5.08,
+  "vixAvg": 23.39,
   "hpSJ": -2.15,
   "p2rSJ": 106.1,
   "techJobs": -2.73,
@@ -27,8 +27,8 @@
   "rentCPI": 2.65,
   "permIdx": 84.3,
   "ins": 3.0,
-  "baa": 1.56,
-  "ndxDD": 11.9,
+  "baa": 1.55,
+  "ndxDD": 12.4,
   "mos": 1.8,
   "cs": 3.71,
   "p2r": 113.2,
@@ -39,18 +39,10 @@
  },
  "signals": {
   "vix": {
-   "iso": "2026-12-01",
-   "date": "Dec 1 close",
-   "detail": "Down from 21.96 the day before. The long-term average is about 19.5. The score uses the 20-market-day average (23.8), so a one-day jump moves it less.",
+   "iso": "2026-12-03",
+   "date": "Dec 3 close",
+   "detail": "Up from 18.38 the day before. The long-term average is about 19.5. The score uses the 20-market-day average (23.4), so a one-day jump moves it less.",
    "series": [
-    [
-     "Oct 21",
-     16.68
-    ],
-    [
-     "Oct 22",
-     19.03
-    ],
     [
      "Oct 23",
      19.45
@@ -162,6 +154,14 @@
     [
      "Dec 1",
      19.26
+    ],
+    [
+     "Dec 2",
+     18.38
+    ],
+    [
+     "Dec 3",
+     18.46
     ]
    ]
   },
@@ -171,14 +171,10 @@
    "detail": "High-grade company bonds paid 6.02%, or 0.89 percentage points more than the 10-year Treasury that month. That is near the low end of the past 20 years: lenders are comfortable."
   },
   "mort": {
-   "iso": "2026-11-25",
-   "date": "Week of Nov 25",
-   "detail": "A year ago it was 6.23%. Down from 7.40% in October.",
+   "iso": "2026-12-03",
+   "date": "Week of Dec 3",
+   "detail": "A year ago it was 6.19%. Down from 7.40% in October.",
    "series": [
-    [
-     "Jun 4",
-     6.48
-    ],
     [
      "Jun 11",
      6.52
@@ -277,6 +273,10 @@
     ],
     [
      "Nov 25",
+     7.21
+    ],
+    [
+     "Dec 3",
      7.21
     ]
    ]
@@ -426,18 +426,10 @@
    "detail": "Home prices compared with San Francisco-area rents are close to their 2005–2025 average."
   },
   "t10": {
-   "iso": "2026-12-01",
-   "date": "Dec 1 close",
-   "detail": "Up from 4.93% the day before.",
+   "iso": "2026-12-03",
+   "date": "Dec 3 close",
+   "detail": "Up from 5.07% the day before.",
    "series": [
-    [
-     "Oct 19",
-     5.15
-    ],
-    [
-     "Oct 20",
-     5.12
-    ],
     [
      "Oct 21",
      5.13
@@ -549,6 +541,14 @@
     [
      "Dec 1",
      5.06
+    ],
+    [
+     "Dec 2",
+     5.07
+    ],
+    [
+     "Dec 3",
+     5.08
     ]
    ]
   },
@@ -573,14 +573,14 @@
    "detail": "27,894 homes were permitted in the San Francisco and San Jose metro areas over the past 24 months, about 16% below the 2005–2025 average pace."
   },
   "baa": {
-   "iso": "2026-12-01",
-   "date": "Dec 1 close",
-   "detail": "Baa-rated company bonds paid 1.56 percentage points more than the 10-year Treasury (Moody's, via FRED). That is near the low end of the past 20 years: lenders are comfortable."
+   "iso": "2026-12-02",
+   "date": "Dec 2 close",
+   "detail": "Baa-rated company bonds paid 1.55 percentage points more than the 10-year Treasury (Moody's, via FRED). That is near the low end of the past 20 years: lenders are comfortable."
   },
   "ndx": {
-   "iso": "2026-12-01",
-   "date": "Dec 1 close",
-   "detail": "The Nasdaq-100 closed at 27,523.77, 11.9% below its 12-month high of 31,224.69 on Oct 6."
+   "iso": "2026-12-02",
+   "date": "Dec 2 close",
+   "detail": "The Nasdaq-100 closed at 27,367.56, 12.4% below its 12-month high of 31,224.69 on Oct 6."
   },
   "supplyP": {
    "iso": "2026-10-01",
@@ -706,16 +706,16 @@
    "detail": "San Jose-area home prices compared with rents: about 6% above normal."
   }
  },
- "score": 53.8,
- "mfScore": 49.1,
+ "score": 53.9,
+ "mfScore": 49.4,
  "pubScore": 53.8,
- "pubMf": 37.8,
+ "pubMf": 38.0,
  "warn": {
-  "workers": 880,
-  "notices": 45,
+  "workers": 809,
+  "notices": 44,
   "period": "Last 30 days",
-  "date": "Dec 2, 2026",
-  "iso": "2026-12-02",
+  "date": "Dec 3, 2026",
+  "iso": "2026-12-03",
   "top": [
    {
     "company": "Cisco Systems, Inc.",
@@ -730,10 +730,10 @@
     "workers": 73
    },
    {
-    "company": "Wedgewood Village Pharmacy, LLC",
-    "workers": 71
+    "company": "LinkedIn Corporation",
+    "workers": 70
    }
   ],
-  "detail": "880 workers are covered by layoff notices filed in the last 30 days."
+  "detail": "809 workers are covered by layoff notices filed in the last 30 days."
  }
 }
