@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-08",
- "updatedAt": "2026-12-09T07:39:35Z",
- "note": "Stock markets were more nervous today, and the VIX fear index rose to 21.8. Mortgage rates are 7.21% and the 10-year Treasury yield closed at 5.01%, so borrowing remains expensive. The single-family homes & condos score is 54 (Elevated, unchanged) and the apartment buildings (5+ units) score is 48 (Elevated, down 1.3).",
+ "asOf": "2026-12-09",
+ "updatedAt": "2026-12-09T15:12:37Z",
+ "note": "Stock markets were fairly steady today, with the VIX fear index at 21.8. Mortgage rates are 7.21% and the 10-year Treasury yield closed at 5.01%, so borrowing remains expensive. The single-family homes & condos score is 54 (Elevated, unchanged) and the apartment buildings (5+ units) score is 48 (Elevated, unchanged).",
  "model": "v5.3",
  "licensedData": true,
  "inputs": {
