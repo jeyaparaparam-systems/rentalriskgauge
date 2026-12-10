@@ -1,18 +1,18 @@
 {
- "asOf": "2026-12-09",
- "updatedAt": "2026-12-09T15:12:37Z",
- "note": "Stock markets were fairly steady today, with the VIX fear index at 21.8. Mortgage rates are 7.21% and the 10-year Treasury yield closed at 5.01%, so borrowing remains expensive. The single-family homes & condos score is 54 (Elevated, unchanged) and the apartment buildings (5+ units) score is 48 (Elevated, unchanged).",
+ "asOf": "2026-12-10",
+ "updatedAt": "2026-12-10T17:04:41Z",
+ "note": "Stock markets were fairly steady today, with the VIX fear index at 20.7. Mortgage rates are 7.23% and the 10-year Treasury yield closed at 4.92%, so borrowing remains expensive. The single-family homes & condos score is 54 (Elevated, unchanged) and the apartment buildings (5+ units) score is 46 (Elevated, down 2.2).",
  "model": "v5.3",
  "licensedData": true,
  "inputs": {
-  "vix": 21.83,
-  "mort": 7.21,
-  "mortChg": 1.02,
+  "vix": 20.73,
+  "mort": 7.23,
+  "mortChg": 1.01,
   "unemp": 4.14,
-  "t10": 5.01,
-  "vixAvg": 23.45,
+  "t10": 4.92,
+  "vixAvg": 23.61,
   "hpSJ": -2.15,
-  "p2rSJ": 106.1,
+  "p2rSJ": 105.9,
   "techJobs": -2.73,
   "payroll": 1.18,
   "lpr": 2.62,
@@ -20,15 +20,15 @@
   "priceCut": 26.3,
   "hp": -2.83,
   "cr": 0.94,
-  "p2rF": 100.8,
+  "p2rF": 100.6,
   "sloos": 5.0,
   "vacRel": -0.3,
   "vacRelChg": 0.0,
-  "rentCPI": 2.65,
+  "rentCPI": 3.43,
   "permIdx": 84.3,
-  "ins": 3.0,
-  "baa": 1.56,
-  "ndxDD": 14.5,
+  "ins": 3.1,
+  "baa": 1.55,
+  "ndxDD": 14.0,
   "mos": 1.7,
   "cs": 3.71,
   "p2r": 113.2,
@@ -39,14 +39,10 @@
  },
  "signals": {
   "vix": {
-   "iso": "2026-12-08",
-   "date": "Dec 8 close",
-   "detail": "Down from 23.26 the day before. The long-term average is about 19.5. The score uses the 20-market-day average (23.4), so a one-day jump moves it less.",
+   "iso": "2026-12-09",
+   "date": "Dec 9 close",
+   "detail": "Down from 21.83 the day before. The long-term average is about 19.5. The score uses the 20-market-day average (23.6), so a one-day jump moves it less.",
    "series": [
-    [
-     "Oct 28",
-     16.91
-    ],
     [
      "Oct 29",
      17.2
@@ -162,6 +158,10 @@
     [
      "Dec 8",
      21.83
+    ],
+    [
+     "Dec 9",
+     20.73
     ]
    ]
   },
@@ -171,14 +171,10 @@
    "detail": "High-grade company bonds paid 5.91%, or 0.94 percentage points more than the 10-year Treasury that month. That is near the low end of the past 20 years: lenders are comfortable."
   },
   "mort": {
-   "iso": "2026-12-03",
-   "date": "Week of Dec 3",
-   "detail": "A year ago it was 6.19%. Down from 7.40% in October.",
+   "iso": "2026-12-10",
+   "date": "Week of Dec 10",
+   "detail": "A year ago it was 6.22%. Down from 7.40% in October.",
    "series": [
-    [
-     "Jun 11",
-     6.52
-    ],
     [
      "Jun 18",
      6.47
@@ -278,6 +274,10 @@
     [
      "Dec 3",
      7.21
+    ],
+    [
+     "Dec 10",
+     7.23
     ]
    ]
   },
@@ -422,18 +422,14 @@
   },
   "valueF": {
    "iso": "2026-07-01",
-   "date": "Q3 2026 prices · October 2026 rents",
+   "date": "Q3 2026 prices · November 2026 rents",
    "detail": "Home prices compared with San Francisco-area rents are close to their 2005–2025 average."
   },
   "t10": {
-   "iso": "2026-12-08",
-   "date": "Dec 8 close",
-   "detail": "About the same as the day before.",
+   "iso": "2026-12-09",
+   "date": "Dec 9 close",
+   "detail": "Down from 5.01% the day before.",
    "series": [
-    [
-     "Oct 26",
-     5.0
-    ],
     [
      "Oct 27",
      4.99
@@ -549,6 +545,10 @@
     [
      "Dec 8",
      5.01
+    ],
+    [
+     "Dec 9",
+     4.92
     ]
    ]
   },
@@ -563,8 +563,8 @@
    "detail": "California rental vacancy from the U.S. Census Bureau was 4.8%, about 0.3 points below its 2005–2025 average of 5.1%. It is statewide and yearly, so it changes slowly."
   },
   "rentCPI": {
-   "iso": "2026-09-01",
-   "date": "September 2026",
+   "iso": "2026-11-01",
+   "date": "November 2026",
    "detail": "Rent paid by tenants in the San Francisco–Oakland area (consumer price index for rent). It covers all leases, so it moves more slowly than asking rents."
   },
   "pipe": {
@@ -573,14 +573,14 @@
    "detail": "27,894 homes were permitted in the San Francisco and San Jose metro areas over the past 24 months, about 16% below the 2005–2025 average pace."
   },
   "baa": {
-   "iso": "2026-12-07",
-   "date": "Dec 7 close",
-   "detail": "Baa-rated company bonds paid 1.56 percentage points more than the 10-year Treasury (Moody's, via FRED). That is near the low end of the past 20 years: lenders are comfortable."
-  },
-  "ndx": {
    "iso": "2026-12-08",
    "date": "Dec 8 close",
-   "detail": "The Nasdaq-100 closed at 26,691.38, 14.5% below its 12-month high of 31,224.69 on Oct 6."
+   "detail": "Baa-rated company bonds paid 1.55 percentage points more than the 10-year Treasury (Moody's, via FRED). That is near the low end of the past 20 years: lenders are comfortable."
+  },
+  "ndx": {
+   "iso": "2026-12-09",
+   "date": "Dec 9 close",
+   "detail": "The Nasdaq-100 closed at 26,852.44, 14.0% below its 12-month high of 31,224.69 on Oct 6."
   },
   "supplyP": {
    "iso": "2026-11-01",
@@ -691,8 +691,8 @@
    "detail": "Typical rent on new leases in the San Francisco and San Jose metro areas (Apartment List): $3,113 a month, up 12.4% from a year ago."
   },
   "ins": {
-   "iso": "2026-09-01",
-   "date": "September 2026",
+   "iso": "2026-11-01",
+   "date": "November 2026",
    "detail": "U.S. consumer price index for tenants' and household insurance."
   },
   "hpSJ": {
@@ -702,14 +702,14 @@
   },
   "valueSJ": {
    "iso": "2026-07-01",
-   "date": "Q3 2026 prices · October 2026 rents",
+   "date": "Q3 2026 prices · November 2026 rents",
    "detail": "San Jose-area home prices compared with rents: about 6% above normal."
   }
  },
- "score": 53.6,
- "mfScore": 48.1,
- "pubScore": 53.3,
- "pubMf": 37.3,
+ "score": 53.7,
+ "mfScore": 45.9,
+ "pubScore": 53.4,
+ "pubMf": 35.9,
  "warn": {
   "workers": 1341,
   "notices": 31,
