@@ -1,16 +1,16 @@
 {
  "asOf": "2026-12-16",
- "updatedAt": "2026-12-16T13:38:23Z",
- "note": "Stock markets were fairly steady today, with the VIX fear index at 25.4. Mortgage rates are 7.23% and the 10-year Treasury yield closed at 4.84%, so borrowing remains expensive. The single-family homes & condos score is 54 (Elevated, unchanged) and the apartment buildings (5+ units) score is 44 (Moderate, unchanged).",
+ "updatedAt": "2026-12-17T03:13:38Z",
+ "note": "Stock markets were fairly steady today, with the VIX fear index at 23.8. Mortgage rates are 7.23% and the 10-year Treasury yield closed at 4.90%, so borrowing remains expensive. The single-family homes & condos score is 54 (Elevated, unchanged) and the apartment buildings (5+ units) score is 46 (Elevated, up 1.3).",
  "model": "v5.3",
  "licensedData": true,
  "inputs": {
-  "vix": 25.4,
+  "vix": 23.77,
   "mort": 7.23,
   "mortChg": 1.01,
   "unemp": 4.14,
-  "t10": 4.84,
-  "vixAvg": 24.27,
+  "t10": 4.9,
+  "vixAvg": 24.23,
   "hpSJ": -2.15,
   "p2rSJ": 105.9,
   "techJobs": -2.73,
@@ -27,7 +27,7 @@
   "rentCPI": 3.43,
   "permIdx": 84.3,
   "ins": 3.1,
-  "baa": 1.62,
+  "baa": 1.65,
   "ndxDD": 17.6,
   "mos": 1.7,
   "cs": 3.71,
@@ -39,14 +39,10 @@
  },
  "signals": {
   "vix": {
-   "iso": "2026-12-15",
-   "date": "Dec 15 close",
-   "detail": "Up from 24.61 the day before. The long-term average is about 19.5. The score uses the 20-market-day average (24.3), so a one-day jump moves it less.",
+   "iso": "2026-12-16",
+   "date": "Dec 16 close",
+   "detail": "Down from 25.40 the day before. The long-term average is about 19.5. The score uses the 20-market-day average (24.2), so a one-day jump moves it less.",
    "series": [
-    [
-     "Nov 4",
-     16.61
-    ],
     [
      "Nov 5",
      28.18
@@ -162,6 +158,10 @@
     [
      "Dec 15",
      25.4
+    ],
+    [
+     "Dec 16",
+     23.77
     ]
    ]
   },
@@ -426,14 +426,10 @@
    "detail": "Home prices compared with San Francisco-area rents are close to their 2005–2025 average."
   },
   "t10": {
-   "iso": "2026-12-15",
-   "date": "Dec 15 close",
-   "detail": "Down from 4.86% the day before.",
+   "iso": "2026-12-16",
+   "date": "Dec 16 close",
+   "detail": "Up from 4.84% the day before.",
    "series": [
-    [
-     "Nov 2",
-     4.91
-    ],
     [
      "Nov 3",
      4.95
@@ -549,6 +545,10 @@
     [
      "Dec 15",
      4.84
+    ],
+    [
+     "Dec 16",
+     4.9
     ]
    ]
   },
@@ -573,9 +573,9 @@
    "detail": "27,894 homes were permitted in the San Francisco and San Jose metro areas over the past 24 months, about 16% below the 2005–2025 average pace."
   },
   "baa": {
-   "iso": "2026-12-14",
-   "date": "Dec 14 close",
-   "detail": "Baa-rated company bonds paid 1.62 percentage points more than the 10-year Treasury (Moody's, via FRED). That is near the low end of the past 20 years: lenders are comfortable."
+   "iso": "2026-12-15",
+   "date": "Dec 15 close",
+   "detail": "Baa-rated company bonds paid 1.65 percentage points more than the 10-year Treasury (Moody's, via FRED). That is near the low end of the past 20 years: lenders are comfortable."
   },
   "ndx": {
    "iso": "2026-12-15",
@@ -707,33 +707,33 @@
   }
  },
  "score": 54.3,
- "mfScore": 44.5,
+ "mfScore": 45.7,
  "pubScore": 53.6,
- "pubMf": 35.2,
+ "pubMf": 35.7,
  "warn": {
-  "workers": 1341,
-  "notices": 31,
+  "workers": 1133,
+  "notices": 19,
   "period": "Last 30 days",
-  "date": "Dec 8, 2026",
-  "iso": "2026-12-08",
+  "date": "Dec 16, 2026",
+  "iso": "2026-12-16",
   "top": [
    {
     "company": "Wisk Aero LLC",
-    "workers": 477
+    "workers": 306
    },
    {
     "company": "Cisco Systems, Inc.",
     "workers": 182
    },
    {
-    "company": "Broadcom Inc.",
-    "workers": 122
+    "company": "Gap Inc.",
+    "workers": 124
    },
    {
-    "company": "Weil, Gotshal & Manges LLP",
-    "workers": 85
+    "company": "Broadcom Inc.",
+    "workers": 122
    }
   ],
-  "detail": "1,341 workers are covered by layoff notices filed in the last 30 days."
+  "detail": "1,133 workers are covered by layoff notices filed in the last 30 days."
  }
 }
