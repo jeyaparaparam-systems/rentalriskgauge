@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-16",
- "updatedAt": "2026-12-17T03:13:38Z",
- "note": "Stock markets were fairly steady today, with the VIX fear index at 23.8. Mortgage rates are 7.23% and the 10-year Treasury yield closed at 4.90%, so borrowing remains expensive. The single-family homes & condos score is 54 (Elevated, unchanged) and the apartment buildings (5+ units) score is 46 (Elevated, up 1.3).",
+ "asOf": "2026-12-17",
+ "updatedAt": "2026-12-17T08:41:53Z",
+ "note": "Stock markets were fairly steady today, with the VIX fear index at 23.8. Mortgage rates are 7.23% and the 10-year Treasury yield closed at 4.90%, so borrowing remains expensive. The single-family homes & condos score is 54 (Elevated, unchanged) and the apartment buildings (5+ units) score is 46 (Elevated, unchanged).",
  "model": "v5.3",
  "licensedData": true,
  "inputs": {
@@ -28,7 +28,7 @@
   "permIdx": 84.3,
   "ins": 3.1,
   "baa": 1.65,
-  "ndxDD": 17.6,
+  "ndxDD": 15.9,
   "mos": 1.7,
   "cs": 3.71,
   "p2r": 113.2,
@@ -578,9 +578,9 @@
    "detail": "Baa-rated company bonds paid 1.65 percentage points more than the 10-year Treasury (Moody's, via FRED). That is near the low end of the past 20 years: lenders are comfortable."
   },
   "ndx": {
-   "iso": "2026-12-15",
-   "date": "Dec 15 close",
-   "detail": "The Nasdaq-100 closed at 25,728.48, 17.6% below its 12-month high of 31,224.69 on Oct 6."
+   "iso": "2026-12-16",
+   "date": "Dec 16 close",
+   "detail": "The Nasdaq-100 closed at 26,252.68, 15.9% below its 12-month high of 31,224.69 on Oct 6."
   },
   "supplyP": {
    "iso": "2026-11-01",
@@ -706,16 +706,16 @@
    "detail": "San Jose-area home prices compared with rents: about 6% above normal."
   }
  },
- "score": 54.3,
+ "score": 54.1,
  "mfScore": 45.7,
  "pubScore": 53.6,
  "pubMf": 35.7,
  "warn": {
-  "workers": 1133,
-  "notices": 19,
+  "workers": 1076,
+  "notices": 15,
   "period": "Last 30 days",
-  "date": "Dec 16, 2026",
-  "iso": "2026-12-16",
+  "date": "Dec 17, 2026",
+  "iso": "2026-12-17",
   "top": [
    {
     "company": "Wisk Aero LLC",
@@ -734,6 +734,6 @@
     "workers": 122
    }
   ],
-  "detail": "1,133 workers are covered by layoff notices filed in the last 30 days."
+  "detail": "1,076 workers are covered by layoff notices filed in the last 30 days."
  }
 }
