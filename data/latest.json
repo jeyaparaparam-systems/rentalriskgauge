@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-17",
- "updatedAt": "2026-12-18T02:14:18Z",
- "note": "Stock markets calmed down today, and the VIX fear index fell to 20.4. Mortgage rates are 7.15% and the 10-year Treasury yield closed at 4.99%, so borrowing remains expensive. The single-family homes & condos score is 53 (Elevated, down 1.2) and the apartment buildings (5+ units) score is 47 (Elevated, up 1.7).",
+ "asOf": "2026-12-18",
+ "updatedAt": "2026-12-18T08:35:46Z",
+ "note": "Stock markets were fairly steady today, with the VIX fear index at 20.4. Mortgage rates are 7.15% and the 10-year Treasury yield closed at 4.99%, so borrowing remains expensive. The single-family homes & condos score is 53 (Elevated, unchanged) and the apartment buildings (5+ units) score is 47 (Elevated, unchanged).",
  "model": "v5.3",
  "licensedData": true,
  "inputs": {
@@ -28,7 +28,7 @@
   "permIdx": 84.3,
   "ins": 3.1,
   "baa": 1.65,
-  "ndxDD": 15.9,
+  "ndxDD": 12.2,
   "mos": 1.7,
   "cs": 3.71,
   "p2r": 113.2,
@@ -578,9 +578,9 @@
    "detail": "Baa-rated company bonds paid 1.65 percentage points more than the 10-year Treasury (Moody's, via FRED). That is near the low end of the past 20 years: lenders are comfortable."
   },
   "ndx": {
-   "iso": "2026-12-16",
-   "date": "Dec 16 close",
-   "detail": "The Nasdaq-100 closed at 26,252.68, 15.9% below its 12-month high of 31,224.69 on Oct 6."
+   "iso": "2026-12-17",
+   "date": "Dec 17 close",
+   "detail": "The Nasdaq-100 closed at 27,406.29, 12.2% below its 12-month high of 31,224.69 on Oct 6."
   },
   "supplyP": {
    "iso": "2026-11-01",
@@ -706,24 +706,20 @@
    "detail": "San Jose-area home prices compared with rents: about 6% above normal."
   }
  },
- "score": 53.1,
+ "score": 52.7,
  "mfScore": 47.4,
  "pubScore": 52.6,
  "pubMf": 36.6,
  "warn": {
-  "workers": 1076,
-  "notices": 15,
+  "workers": 894,
+  "notices": 13,
   "period": "Last 30 days",
-  "date": "Dec 17, 2026",
-  "iso": "2026-12-17",
+  "date": "Dec 18, 2026",
+  "iso": "2026-12-18",
   "top": [
    {
     "company": "Wisk Aero LLC",
     "workers": 306
-   },
-   {
-    "company": "Cisco Systems, Inc.",
-    "workers": 182
    },
    {
     "company": "Gap Inc.",
@@ -732,8 +728,12 @@
    {
     "company": "Broadcom Inc.",
     "workers": 122
+   },
+   {
+    "company": "Alumis Inc",
+    "workers": 79
    }
   ],
-  "detail": "1,076 workers are covered by layoff notices filed in the last 30 days."
+  "detail": "894 workers are covered by layoff notices filed in the last 30 days."
  }
 }
