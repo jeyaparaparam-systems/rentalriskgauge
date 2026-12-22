@@ -1,16 +1,16 @@
 {
- "asOf": "2026-12-18",
- "updatedAt": "2026-12-19T05:39:16Z",
- "note": "Stock markets calmed down today, and the VIX fear index fell to 17.4. Mortgage rates are 7.15% and the 10-year Treasury yield closed at 4.98%, so borrowing remains expensive. The single-family homes & condos score is 52 (Elevated, down 1.5) and the apartment buildings (5+ units) score is 46 (Elevated, down 0.9).",
+ "asOf": "2026-12-21",
+ "updatedAt": "2026-12-22T03:53:00Z",
+ "note": "Stock markets were fairly steady today, with the VIX fear index at 17.0. Mortgage rates are 7.15% and the 10-year Treasury yield closed at 5.02%, so borrowing remains expensive. The single-family homes & condos score is 52 (Elevated, unchanged) and the apartment buildings (5+ units) score is 47 (Elevated, up 0.8).",
  "model": "v5.3",
  "licensedData": true,
  "inputs": {
-  "vix": 17.39,
+  "vix": 17.0,
   "mort": 7.15,
   "mortChg": 0.94,
   "unemp": 4.14,
-  "t10": 4.98,
-  "vixAvg": 22.9,
+  "t10": 5.02,
+  "vixAvg": 22.42,
   "hpSJ": -2.15,
   "p2rSJ": 105.9,
   "techJobs": -1.92,
@@ -27,7 +27,7 @@
   "rentCPI": 3.43,
   "permIdx": 84.3,
   "ins": 3.1,
-  "baa": 1.59,
+  "baa": 1.57,
   "ndxDD": 10.9,
   "mos": 1.7,
   "cs": 3.71,
@@ -39,14 +39,10 @@
  },
  "signals": {
   "vix": {
-   "iso": "2026-12-18",
-   "date": "Dec 18 close",
-   "detail": "Down from 20.38 the day before. The long-term average is about 19.5. The score uses the 20-market-day average (22.9), so a one-day jump moves it less.",
+   "iso": "2026-12-21",
+   "date": "Dec 21 close",
+   "detail": "Down from 17.39 the day before. The long-term average is about 19.5. The score uses the 20-market-day average (22.4), so a one-day jump moves it less.",
    "series": [
-    [
-     "Nov 9",
-     19.92
-    ],
     [
      "Nov 10",
      19.46
@@ -162,6 +158,10 @@
     [
      "Dec 18",
      17.39
+    ],
+    [
+     "Dec 21",
+     17.0
     ]
    ]
   },
@@ -426,14 +426,10 @@
    "detail": "Home prices compared with San Francisco-area rents are close to their 2005–2025 average."
   },
   "t10": {
-   "iso": "2026-12-18",
-   "date": "Dec 18 close",
-   "detail": "Down from 4.99% the day before.",
+   "iso": "2026-12-21",
+   "date": "Dec 21 close",
+   "detail": "Up from 4.98% the day before.",
    "series": [
-    [
-     "Nov 5",
-     4.84
-    ],
     [
      "Nov 6",
      4.86
@@ -549,6 +545,10 @@
     [
      "Dec 18",
      4.98
+    ],
+    [
+     "Dec 21",
+     5.02
     ]
    ]
   },
@@ -573,9 +573,9 @@
    "detail": "27,894 homes were permitted in the San Francisco and San Jose metro areas over the past 24 months, about 16% below the 2005–2025 average pace."
   },
   "baa": {
-   "iso": "2026-12-17",
-   "date": "Dec 17 close",
-   "detail": "Baa-rated company bonds paid 1.59 percentage points more than the 10-year Treasury (Moody's, via FRED). That is near the low end of the past 20 years: lenders are comfortable."
+   "iso": "2026-12-18",
+   "date": "Dec 18 close",
+   "detail": "Baa-rated company bonds paid 1.57 percentage points more than the 10-year Treasury (Moody's, via FRED). That is near the low end of the past 20 years: lenders are comfortable."
   },
   "ndx": {
    "iso": "2026-12-18",
@@ -706,10 +706,10 @@
    "detail": "San Jose-area home prices compared with rents: about 6% above normal."
   }
  },
- "score": 51.6,
- "mfScore": 46.5,
- "pubScore": 51.6,
- "pubMf": 35.5,
+ "score": 51.5,
+ "mfScore": 47.3,
+ "pubScore": 51.5,
+ "pubMf": 35.9,
  "warn": {
   "workers": 894,
   "notices": 13,
