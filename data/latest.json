@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-21",
- "updatedAt": "2026-12-22T03:53:00Z",
- "note": "Stock markets were fairly steady today, with the VIX fear index at 17.0. Mortgage rates are 7.15% and the 10-year Treasury yield closed at 5.02%, so borrowing remains expensive. The single-family homes & condos score is 52 (Elevated, unchanged) and the apartment buildings (5+ units) score is 47 (Elevated, up 0.8).",
+ "asOf": "2026-12-22",
+ "updatedAt": "2026-12-22T09:19:07Z",
+ "note": "Stock markets were fairly steady today, with the VIX fear index at 17.0. Mortgage rates are 7.15% and the 10-year Treasury yield closed at 5.02%, so borrowing remains expensive. The single-family homes & condos score is 52 (Elevated, unchanged) and the apartment buildings (5+ units) score is 47 (Elevated, unchanged).",
  "model": "v5.3",
  "licensedData": true,
  "inputs": {
@@ -28,7 +28,7 @@
   "permIdx": 84.3,
   "ins": 3.1,
   "baa": 1.57,
-  "ndxDD": 10.9,
+  "ndxDD": 10.7,
   "mos": 1.7,
   "cs": 3.71,
   "p2r": 113.2,
@@ -578,9 +578,9 @@
    "detail": "Baa-rated company bonds paid 1.57 percentage points more than the 10-year Treasury (Moody's, via FRED). That is near the low end of the past 20 years: lenders are comfortable."
   },
   "ndx": {
-   "iso": "2026-12-18",
-   "date": "Dec 18 close",
-   "detail": "The Nasdaq-100 closed at 27,826.76, 10.9% below its 12-month high of 31,224.69 on Oct 6."
+   "iso": "2026-12-21",
+   "date": "Dec 21 close",
+   "detail": "The Nasdaq-100 closed at 27,897.92, 10.7% below its 12-month high of 31,224.69 on Oct 6."
   },
   "supplyP": {
    "iso": "2026-11-01",
