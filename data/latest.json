@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-28",
- "updatedAt": "2026-12-29T04:38:01Z",
+ "asOf": "2026-12-29",
+ "updatedAt": "2026-12-29T09:49:11Z",
  "note": "Stock markets were fairly steady today, with the VIX fear index at 15.4. Mortgage rates are 7.21% and the 10-year Treasury yield closed at 5.04%, so borrowing remains expensive. The single-family homes & condos score is 52 (Elevated, unchanged) and the apartment buildings (5+ units) score is 48 (Elevated, unchanged).",
  "model": "v5.3",
  "licensedData": true,
@@ -28,7 +28,7 @@
   "permIdx": 85.3,
   "ins": 3.1,
   "baa": 1.58,
-  "ndxDD": 10.3,
+  "ndxDD": 10.6,
   "mos": 1.7,
   "cs": 3.71,
   "p2r": 113.2,
@@ -578,9 +578,9 @@
    "detail": "Baa-rated company bonds paid 1.58 percentage points more than the 10-year Treasury (Moody's, via FRED). That is near the low end of the past 20 years: lenders are comfortable."
   },
   "ndx": {
-   "iso": "2026-12-24",
-   "date": "Dec 24 close",
-   "detail": "The Nasdaq-100 closed at 28,003.51, 10.3% below its 12-month high of 31,224.69 on Oct 6."
+   "iso": "2026-12-28",
+   "date": "Dec 28 close",
+   "detail": "The Nasdaq-100 closed at 27,924.63, 10.6% below its 12-month high of 31,224.69 on Oct 6."
   },
   "supplyP": {
    "iso": "2026-11-01",
@@ -702,7 +702,7 @@
    "detail": "San Jose-area home prices compared with rents: about 6% above normal."
   }
  },
- "score": 51.7,
+ "score": 51.8,
  "mfScore": 47.8,
  "pubScore": 51.6,
  "pubMf": 36.2,
